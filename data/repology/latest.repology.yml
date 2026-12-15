@@ -1,5 +1,804 @@
-- repo: kali_rolling
+- repo: adelie_current
+  subrepo: user
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: The ultra fast download utility
+  maintainers:
+    - alicela1n@protonmail.com
+  licenses:
+    - GPL-2.0+
+- repo: adelie_current
+  subrepo: user
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: The ultra fast download utility (debug symbols)
+  maintainers:
+    - alicela1n@protonmail.com
+  licenses:
+    - GPL-2.0+
+- repo: adelie_current
+  subrepo: user
+  srcname: aria2
+  binname: aria2-dev
+  visiblename: aria2-dev
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: The ultra fast download utility (development files)
+  maintainers:
+    - alicela1n@protonmail.com
+  licenses:
+    - GPL-2.0+
+- repo: adelie_current
+  subrepo: user
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: The ultra fast download utility (documentation)
+  maintainers:
+    - alicela1n@protonmail.com
+  licenses:
+    - GPL-2.0+
+- repo: adelie_current
+  subrepo: user
+  srcname: aria2
+  binname: aria2-openrc
+  visiblename: aria2-openrc
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - alicela1n@protonmail.com
+  licenses:
+    - GPL-2.0+
+- repo: alpine_3_19
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r0
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r1
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: chocolatey
+  binname: aria2
+  visiblename: Aria2 Client
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: CLI Metalink/BitTorrent client
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alt_p11
+  srcname: aria2
+  binnames:
+    - aria2
+    - aria2-debuginfo
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-alt1
+  status: newest
+  summary: aria2 - a simple utility for downloading files faster
+  maintainers:
+    - oddity@altlinux.ru
+  licenses:
+    - GPLv2+ with exceptions
+  categories:
+    - Networking/File transfer
+- repo: altsisyphus
+  srcname: aria2
+  binnames:
+    - aria2
+    - aria2-debuginfo
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-alt1
+  status: newest
+  summary: aria2 - a simple utility for downloading files faster
+  maintainers:
+    - oddity@altlinux.ru
+  licenses:
+    - GPLv2+ with exceptions
+  categories:
+    - Networking/File transfer
+- repo: aosc
+  srcname: app-web/aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-1
+  status: newest
+  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - net
+- repo: arch
+  subrepo: extra
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-3
+  status: newest
+  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
+  licenses:
+    - GPL-2.0-only
+- repo: aur
+  srcname: aria2-fast
+  binname: aria2-fast
+  visiblename: aria2-fast
+  version: 1.37.0
+  origversion: 1.37.0-2
+  status: newest
+  summary: Aria2 Download utility with little patch to maximize aria2 download speed
+  maintainers:
+    - pandada8@aur
+  licenses:
+    - GPL
+- repo: aur
+  srcname: aria2-git
+  binname: aria2-git
+  visiblename: aria2-git
+  version: 1.37.0.r38.gdc89cd3d
+  origversion: 1.37.0.r38.gdc89cd3d-1
+  status: rolling
+  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
+  maintainers:
+    - trialnerror@aur
+  licenses:
+    - GPL-2.0-only
+- repo: artix
+  subrepo: world
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-3
+  status: newest
+  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
+  licenses:
+    - GPL-2.0-only
+- repo: baulk
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: The ultra fast download utility
+- repo: carbs
+  subrepo: community
+  srcname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: Lightweight command-line download utility
+  maintainers:
+    - cem@carbslinux.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: chimera
   subrepo: main
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Multi-protocol download utility
+  licenses:
+    - GPL-2.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: aria2
+  binname: aria2-doc
+  visiblename: aria2-doc
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Multi-protocol download utility (documentation)
+  licenses:
+    - GPL-2.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: aria2
+  binname: aria2-locale
+  visiblename: aria2-locale
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Multi-protocol download utility (locale data)
+  licenses:
+    - GPL-2.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: aria2
+  binname: aria2-man
+  visiblename: aria2-man
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Multi-protocol download utility (manual pages)
+  licenses:
+    - GPL-2.0-or-later
+- repo: chromebrew
+  srcname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.
+  licenses:
+    - GPL-2+-with-openssl-exception
+- repo: cygwin
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-1
+  status: newest
+  summary: HTTP/S, FTP, BitTorrent, Metalink downloader
+  maintainers:
+    - brian.inglis@cygwin
+  licenses:
+    - GPL-2.0-or-later AND OpenSSL
+  categories:
+    - Net
+- repo: cygwin
+  srcname: aria2
+  binname: aria2-debuginfo
+  visiblename: aria2-debuginfo
+  version: 1.37.0
+  origversion: 1.37.0-1
+  status: newest
+  summary: HTTP/S, FTP, BitTorrent, Metalink downloader
+  maintainers:
+    - brian.inglis@cygwin
+  licenses:
+    - GPL-2.0-or-later AND OpenSSL
+  categories:
+    - Debug
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-3
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
+  categories:
+    - net
+- repo: debian_14
+  subrepo: forky/main
   srcname: aria2
   binnames:
     - aria2
@@ -14,6 +813,137 @@
     - kartik@debian.org
   categories:
     - net
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-4
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
+  categories:
+    - net
+- repo: deepin_25
+  subrepo: main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-3
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-4
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
+  categories:
+    - net
+- repo: epel_10
+  srcname: aria2
+  binnames:
+    - aria2
+    - aria2-debuginfo
+    - aria2-debugsource
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-6.el10_1
+  status: newest
+  summary: High speed download utility with resuming and segmented downloading
+  licenses:
+    - LicenseRef-Callaway-GPLv2+-with-exceptions
+  categories:
+    - Unspecified
+- repo: exherbo
+  subrepo: mixi
+  srcname: net-misc/aria2
+  visiblename: net-misc/aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: A multi-protocol and multi-source cli download manager
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - net-misc
+- repo: fedora_40
+  subrepo: release
+  srcname: aria2
+  binnames:
+    - aria2
+    - aria2-debuginfo
+    - aria2-debugsource
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-3.fc40
+  status: newest
+  summary: High speed download utility with resuming and segmented downloading
+  licenses:
+    - GPLv2+ with exceptions
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: aria2
+  binnames:
+    - aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-4.fc41
+  status: newest
+  summary: High speed download utility with resuming and segmented downloading
+  licenses:
+    - GPLv2+ with exceptions
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: aria2
+  binnames:
+    - aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-6.fc42
+  status: newest
+  summary: High speed download utility with resuming and segmented downloading
+  licenses:
+    - LicenseRef-Callaway-GPLv2+-with-exceptions
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: aria2
+  binnames:
+    - aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-7.fc43
+  status: newest
+  summary: High speed download utility with resuming and segmented downloading
+  licenses:
+    - LicenseRef-Callaway-GPLv2+-with-exceptions
+  categories:
+    - Unspecified
 - repo: fedora_44
   subrepo: release
   srcname: aria2
@@ -42,28 +972,6 @@
     - LicenseRef-Callaway-GPLv2+-with-exceptions
   categories:
     - Unspecified
-- repo: kaos
-  subrepo: apps
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-4
-  status: newest
-  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - GPL
-- repo: kiss_community
-  subrepo: community
-  srcname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  maintainers:
-    - prathamin@proton.me
 - repo: fedora_rawhide
   subrepo: development
   srcname: aria2
@@ -124,6 +1032,51 @@
   origversion: null
   status: newest
   summary: Utility for parallel downloading files
+- repo: homebrew
+  srcname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: Download with resuming and segmented downloading
+- repo: kali_rolling
+  subrepo: main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-4
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
+  categories:
+    - net
+- repo: kaos
+  subrepo: apps
+  srcname: aria2
+  binname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0-4
+  status: newest
+  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - GPL
+- repo: kiss_community
+  subrepo: community
+  srcname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  maintainers:
+    - prathamin@proton.me
 - repo: liguros_stable
   srcname: net-misc/aria2
   visiblename: net-misc/aria2
@@ -139,6 +1092,19 @@
     - GPL-2
   categories:
     - net-misc
+- repo: nix_stable_25_05
+  srcname: aria2
+  visiblename: aria2
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: Lightweight, multi-protocol, multi-source, command-line download utility
+  maintainers:
+    - brightone@protonmail.com
+    - koral@mailoo.org
+    - tim.haering@posteo.net
+  licenses:
+    - GPL-2.0-or-later
 - repo: liguros_develop
   srcname: net-misc/aria2
   visiblename: net-misc/aria2
@@ -288,19 +1254,6 @@
     - tim.haering@posteo.net
   licenses:
     - GPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: Lightweight, multi-protocol, multi-source, command-line download utility
-  maintainers:
-    - brightone@protonmail.com
-    - koral@mailoo.org
-    - tim.haering@posteo.net
-  licenses:
-    - GPL-2.0-or-later
 - repo: nix_stable_25_11
   srcname: aria2
   visiblename: aria2
@@ -350,6 +1303,17 @@
     - tim.haering@posteo.net
   licenses:
     - GPL-2.0-or-later
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.37"
+  origversion: null
+  status: newest
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
 - repo: npackd_stable64
   srcname: net.sourceforge.aria2.Aria2_64
   binname: net.sourceforge.aria2.Aria2_64
@@ -384,18 +1348,6 @@
   summary: aria2 - lightweight multi-protocol and multi-source download utility
   categories:
     - Applications/Internet
-- repo: pkgsrc_2026_2
-  srcname: net/aria2
-  binname: aria2
-  visiblename: net/aria2
-  version: 1.37.0
-  origversion: 1.37.0nb3
-  status: newest
-  summary: Multi-threaded, multi-protocol, flexible download accelerator
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - net
 - repo: openmamba
   subrepo: base
   srcname: aria2
@@ -412,17 +1364,6 @@
     - GPL
   categories:
     - Applications/Networking
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.37"
-  origversion: null
-  status: newest
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: aria2
@@ -520,7 +1461,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: aria2
   binnames:
     - aria2
@@ -536,7 +1477,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: aria2
   binnames:
     - aria2
@@ -565,6 +1506,18 @@
     - GPLv2
   categories:
     - app:console
+- repo: pkgsrc_2026_2
+  srcname: net/aria2
+  binname: aria2
+  visiblename: net/aria2
+  version: 1.37.0
+  origversion: 1.37.0nb3
+  status: newest
+  summary: Multi-threaded, multi-protocol, flexible download accelerator
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - net
 - repo: pkgsrc_2026_3
   srcname: net/aria2
   binname: aria2
@@ -808,113 +1761,6 @@
     - kartik@debian.org
   categories:
     - universe/net
-- repo: adelie_current
-  subrepo: user
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: The ultra fast download utility
-  maintainers:
-    - alicela1n@protonmail.com
-  licenses:
-    - GPL-2.0+
-- repo: adelie_current
-  subrepo: user
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: The ultra fast download utility (debug symbols)
-  maintainers:
-    - alicela1n@protonmail.com
-  licenses:
-    - GPL-2.0+
-- repo: adelie_current
-  subrepo: user
-  srcname: aria2
-  binname: aria2-dev
-  visiblename: aria2-dev
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: The ultra fast download utility (development files)
-  maintainers:
-    - alicela1n@protonmail.com
-  licenses:
-    - GPL-2.0+
-- repo: adelie_current
-  subrepo: user
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: The ultra fast download utility (documentation)
-  maintainers:
-    - alicela1n@protonmail.com
-  licenses:
-    - GPL-2.0+
-- repo: adelie_current
-  subrepo: user
-  srcname: aria2
-  binname: aria2-openrc
-  visiblename: aria2-openrc
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - alicela1n@protonmail.com
-  licenses:
-    - GPL-2.0+
-- repo: altsisyphus
-  srcname: aria2
-  binnames:
-    - aria2
-    - aria2-debuginfo
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-alt1
-  status: newest
-  summary: aria2 - a simple utility for downloading files faster
-  maintainers:
-    - oddity@altlinux.ru
-  licenses:
-    - GPLv2+ with exceptions
-  categories:
-    - Networking/File transfer
-- repo: alpine_3_19
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
 - repo: ubuntu_25_04
   subrepo: plucky/universe
   srcname: aria2
@@ -979,19 +1825,6 @@
     - kartik@debian.org
   categories:
     - universe/net
-- repo: alpine_3_19
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: aria2
@@ -1047,130 +1880,6 @@
     - yosh-git@riseup.net
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: homebrew
-  srcname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: Download with resuming and segmented downloading
-- repo: alpine_3_20
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
 - repo: vylen
   subrepo: community
   srcname: aria2
@@ -1178,617 +1887,9 @@
   version: 1.37.0
   origversion: 1.37.0-1
   status: newest
-  summary: Download utility that supports HTTP(S), FTP, Bittorrent and MetaLink
+  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
   maintainers:
     - wonkru-dev@proton.me
-- repo: alpine_3_21
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r0
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (documentation)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alt_p11
-  srcname: aria2
-  binnames:
-    - aria2
-    - aria2-debuginfo
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-alt1
-  status: newest
-  summary: aria2 - a simple utility for downloading files faster
-  maintainers:
-    - oddity@altlinux.ru
-  licenses:
-    - GPLv2+ with exceptions
-  categories:
-    - Networking/File transfer
-- repo: aosc
-  srcname: app-web/aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-1
-  status: newest
-  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - net
-- repo: arch
-  subrepo: extra
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-3
-  status: newest
-  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
-  licenses:
-    - GPL-2.0-only
-- repo: aur
-  srcname: aria2-fast
-  binname: aria2-fast
-  visiblename: aria2-fast
-  version: 1.37.0
-  origversion: 1.37.0-2
-  status: newest
-  summary: Aria2 Download utility with little patch to maximize aria2 download speed
-  maintainers:
-    - pandada8@aur
-  licenses:
-    - GPL
-- repo: aur
-  srcname: aria2-git
-  binname: aria2-git
-  visiblename: aria2-git
-  version: 1.37.0.r38.gdc89cd3d
-  origversion: 1.37.0.r38.gdc89cd3d-1
-  status: rolling
-  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
-  maintainers:
-    - trialnerror@aur
-  licenses:
-    - GPL-2.0-only
-- repo: artix
-  subrepo: world
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-3
-  status: newest
-  summary: Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink
-  licenses:
-    - GPL-2.0-only
-- repo: baulk
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: The ultra fast download utility
-- repo: carbs
-  subrepo: community
-  srcname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: Lightweight command-line download utility
-  maintainers:
-    - cem@carbslinux.org
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Multi-protocol download utility
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: aria2
-  binname: aria2-doc
-  visiblename: aria2-doc
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Multi-protocol download utility (documentation)
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: aria2
-  binname: aria2-locale
-  visiblename: aria2-locale
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Multi-protocol download utility (locale data)
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: aria2
-  binname: aria2-man
-  visiblename: aria2-man
-  version: 1.37.0
-  origversion: 1.37.0-r1
-  status: newest
-  summary: Multi-protocol download utility (manual pages)
-  licenses:
-    - GPL-2.0-or-later
-- repo: chocolatey
-  binname: aria2
-  visiblename: Aria2 Client
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: CLI Metalink/BitTorrent client
-- repo: chromebrew
-  srcname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink.
-  licenses:
-    - GPL-2+-with-openssl-exception
-- repo: cygwin
-  srcname: aria2
-  binname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-1
-  status: newest
-  summary: HTTP/S, FTP, BitTorrent, Metalink downloader
-  maintainers:
-    - brian.inglis@cygwin
-  licenses:
-    - GPL-2.0-or-later AND OpenSSL
-  categories:
-    - Net
-- repo: cygwin
-  srcname: aria2
-  binname: aria2-debuginfo
-  visiblename: aria2-debuginfo
-  version: 1.37.0
-  origversion: 1.37.0-1
-  status: newest
-  summary: HTTP/S, FTP, BitTorrent, Metalink downloader
-  maintainers:
-    - brian.inglis@cygwin
-  licenses:
-    - GPL-2.0-or-later AND OpenSSL
-  categories:
-    - Debug
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-3
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-  categories:
-    - net
-- repo: debian_14
-  subrepo: forky/main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-4
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-  categories:
-    - net
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-4
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-  categories:
-    - net
-- repo: deepin_25
-  subrepo: main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-3
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
 - repo: wikidata
   srcname: Q654196
   visiblename: aria2
@@ -1798,122 +1899,11 @@
   summary: free multi-protocol command-line download manager
   licenses:
     - GNU General Public License, version 2.0 or later
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-4
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-  categories:
-    - net
-- repo: epel_10
-  srcname: aria2
-  binnames:
-    - aria2
-    - aria2-debuginfo
-    - aria2-debugsource
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-6.el10_1
-  status: newest
-  summary: High speed download utility with resuming and segmented downloading
-  licenses:
-    - LicenseRef-Callaway-GPLv2+-with-exceptions
-  categories:
-    - Unspecified
-- repo: exherbo
-  subrepo: mixi
-  srcname: net-misc/aria2
-  visiblename: net-misc/aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: A multi-protocol and multi-source cli download manager
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - net-misc
-- repo: fedora_40
-  subrepo: release
-  srcname: aria2
-  binnames:
-    - aria2
-    - aria2-debuginfo
-    - aria2-debugsource
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-3.fc40
-  status: newest
-  summary: High speed download utility with resuming and segmented downloading
-  licenses:
-    - GPLv2+ with exceptions
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: aria2
-  binnames:
-    - aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-4.fc41
-  status: newest
-  summary: High speed download utility with resuming and segmented downloading
-  licenses:
-    - GPLv2+ with exceptions
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: aria2
-  binnames:
-    - aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-6.fc42
-  status: newest
-  summary: High speed download utility with resuming and segmented downloading
-  licenses:
-    - LicenseRef-Callaway-GPLv2+-with-exceptions
-  categories:
-    - Unspecified
-- repo: fedora_43
-  subrepo: release
-  srcname: aria2
-  binnames:
-    - aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0-7.fc43
-  status: newest
-  summary: High speed download utility with resuming and segmented downloading
-  licenses:
-    - LicenseRef-Callaway-GPLv2+-with-exceptions
-  categories:
-    - Unspecified
-- repo: pclinuxos
-  srcname: aria2
-  visiblename: aria2
-  version: 1.36.0
-  origversion: 1.36.0-2pclos2022
-  status: outdated
-  summary: Download utility with resuming and segmented downloading
-  categories:
-    - Networking/File transfer
-  vulnerable: true
 - repo: npackd_stable
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: 1.16.3
+  version: "1.10"
   origversion: null
   status: legacy
   licenses:
@@ -1925,42 +1915,6 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: "1.35"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.36"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: 1.16.5
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: net.sourceforge.aria2.Aria2_64
-  binname: net.sourceforge.aria2.Aria2_64
-  visiblename: Aria2 64 bit
   version: "1.15"
   origversion: null
   status: legacy
@@ -1969,14 +1923,17 @@
   categories:
     - Communications
   vulnerable: true
-- repo: haikuports_master
-  srcname: net-misc/aria2
-  visiblename: net-misc/aria2
-  version: 1.36.0
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: 1.9.5
   origversion: null
-  status: outdated
+  status: legacy
+  licenses:
+    - GPLv2
   categories:
-    - net-misc
+    - Communications
   vulnerable: true
 - repo: aix_osp
   srcname: aria2
@@ -2073,7 +2030,19 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: 1.15.1
+  version: "1.14"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.12"
   origversion: null
   status: legacy
   licenses:
@@ -2189,6 +2158,18 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: 1.14.2
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
 - repo: gobolinux
   srcname: Aria2
   visiblename: Aria2
@@ -2198,6 +2179,15 @@
   summary: Command-line download utility for HTTP(S), FTP, BitTorrent, and Metalink
   licenses:
     - GNU General Public License version 2 or later
+  vulnerable: true
+- repo: haikuports_master
+  srcname: net-misc/aria2
+  visiblename: net-misc/aria2
+  version: 1.36.0
+  origversion: null
+  status: outdated
+  categories:
+    - net-misc
   vulnerable: true
 - repo: liguros_stable
   srcname: net-misc/aria2
@@ -2283,30 +2273,6 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: 1.9.5
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.10"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
   version: 1.10.6
   origversion: null
   status: legacy
@@ -2379,18 +2345,6 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: "1.12"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
   version: 1.12.1
   origversion: null
   status: legacy
@@ -2415,31 +2369,7 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: "1.14"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: 1.14.2
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.15"
+  version: 1.15.1
   origversion: null
   status: legacy
   licenses:
@@ -2464,6 +2394,30 @@
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
   version: "1.16"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: 1.16.3
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: 1.16.5
   origversion: null
   status: legacy
   licenses:
@@ -2560,6 +2514,42 @@
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
   version: "1.34"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.35"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.36"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: net.sourceforge.aria2.Aria2_64
+  binname: net.sourceforge.aria2.Aria2_64
+  visiblename: Aria2 64 bit
+  version: "1.15"
   origversion: null
   status: legacy
   licenses:
@@ -2803,6 +2793,16 @@
     - kartik@debian.org
   categories:
     - net
+  vulnerable: true
+- repo: pclinuxos
+  srcname: aria2
+  visiblename: aria2
+  version: 1.36.0
+  origversion: 1.36.0-2pclos2022
+  status: outdated
+  summary: Download utility with resuming and segmented downloading
+  categories:
+    - Networking/File transfer
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
