@@ -1,3 +1,24 @@
+- repo: aix_osp
+  srcname: aria2
+  visiblename: aria2
+  version: 1.17.0
+  origversion: 1.17.0-1
+  status: legacy
+  vulnerable: true
+- repo: deepin_25
+  subrepo: main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-3
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
 - repo: adelie_current
   subrepo: user
   srcname: aria2
@@ -141,6 +162,13 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later
+- repo: aix_osp
+  srcname: aria2
+  visiblename: aria2
+  version: 1.16.5
+  origversion: 1.16.5-1
+  status: legacy
+  vulnerable: true
 - repo: alpine_3_20
   subrepo: community
   srcname: aria2
@@ -401,6 +429,22 @@
     - wanghao03@loongson.cn
   licenses:
     - GPL-2.0-or-later
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.37.0
+  origversion: 1.37.0+debian-4
+  status: newest
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
+  categories:
+    - net
 - repo: alpine_3_24
   subrepo: community
   srcname: aria2
@@ -531,52 +575,57 @@
     - wanghao03@loongson.cn
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
+- repo: nix_stable_24_05
   srcname: aria2
-  binname: aria2-bash-completion
-  visiblename: aria2-bash-completion
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Bash completions for aria2
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2-daemon
-  visiblename: aria2-daemon
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Support for running Aria2 as a daemon using OpenRC
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_edge
-  subrepo: community
-  srcname: aria2
-  binname: aria2-dbg
-  visiblename: aria2-dbg
-  version: 1.37.0
-  origversion: 1.37.0-r2
-  status: newest
-  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - GPL-2.0-or-later
-- repo: chocolatey
-  binname: aria2
-  visiblename: Aria2 Client
+  visiblename: aria2
   version: 1.37.0
   origversion: null
   status: newest
-  summary: CLI Metalink/BitTorrent client
+  summary: A lightweight, multi-protocol, multi-source, command-line download utility
+  maintainers:
+    - brightone@protonmail.com
+    - koral@mailoo.org
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-bash-completion
+  visiblename: aria2-bash-completion
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Bash completions for aria2
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-daemon
+  visiblename: aria2-daemon
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Support for running Aria2 as a daemon using OpenRC
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_edge
+  subrepo: community
+  srcname: aria2
+  binname: aria2-dbg
+  visiblename: aria2-dbg
+  version: 1.37.0
+  origversion: 1.37.0-r2
+  status: newest
+  summary: Download utility for HTTP(S), (S)FTP, Bittorrent, and Metalink (debug symbols)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - GPL-2.0-or-later
 - repo: alpine_edge
   subrepo: community
   srcname: aria2
@@ -744,6 +793,13 @@
   summary: Multi-protocol download utility (manual pages)
   licenses:
     - GPL-2.0-or-later
+- repo: chocolatey
+  binname: aria2
+  visiblename: Aria2 Client
+  version: 1.37.0
+  origversion: null
+  status: newest
+  summary: CLI Metalink/BitTorrent client
 - repo: chromebrew
   srcname: aria2
   visiblename: aria2
@@ -815,36 +871,6 @@
     - net
 - repo: debian_unstable
   subrepo: sid/main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-4
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-  categories:
-    - net
-- repo: deepin_25
-  subrepo: main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.37.0
-  origversion: 1.37.0+debian-3
-  status: newest
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-- repo: devuan_unstable
-  subrepo: unstable/main
   srcname: aria2
   binnames:
     - aria2
@@ -1092,19 +1118,6 @@
     - GPL-2
   categories:
     - net-misc
-- repo: nix_stable_25_05
-  srcname: aria2
-  visiblename: aria2
-  version: 1.37.0
-  origversion: null
-  status: newest
-  summary: Lightweight, multi-protocol, multi-source, command-line download utility
-  maintainers:
-    - brightone@protonmail.com
-    - koral@mailoo.org
-    - tim.haering@posteo.net
-  licenses:
-    - GPL-2.0-or-later
 - repo: liguros_develop
   srcname: net-misc/aria2
   visiblename: net-misc/aria2
@@ -1229,19 +1242,20 @@
   summary: A multi-protocol & multi-source, cross platform download utility (mingw-w64)
   licenses:
     - spdx:GPL-2.0-or-later
-- repo: nix_stable_24_05
+- repo: nix_stable_24_11
   srcname: aria2
   visiblename: aria2
   version: 1.37.0
   origversion: null
   status: newest
-  summary: A lightweight, multi-protocol, multi-source, command-line download utility
+  summary: Lightweight, multi-protocol, multi-source, command-line download utility
   maintainers:
     - brightone@protonmail.com
     - koral@mailoo.org
+    - tim.haering@posteo.net
   licenses:
     - GPL-2.0-or-later
-- repo: nix_stable_24_11
+- repo: nix_stable_25_05
   srcname: aria2
   visiblename: aria2
   version: 1.37.0
@@ -1427,7 +1441,7 @@
     - aria2-devel
   visiblename: aria2
   version: 1.37.0
-  origversion: 1.37.0-3.2
+  origversion: 1.37.0-3.3
   status: newest
   summary: Parallelizing Multi-Protocol Utility for Downloading Files
   licenses:
@@ -1461,7 +1475,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: aria2
   binnames:
     - aria2
@@ -1477,7 +1491,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: aria2
   binnames:
     - aria2
@@ -1899,56 +1913,6 @@
   summary: free multi-protocol command-line download manager
   licenses:
     - GNU General Public License, version 2.0 or later
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.10"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.15"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: 1.9.5
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: aix_osp
-  srcname: aria2
-  visiblename: aria2
-  version: 1.16.5
-  origversion: 1.16.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: aria2
-  visiblename: aria2
-  version: 1.17.0
-  origversion: 1.17.0-1
-  status: legacy
-  vulnerable: true
 - repo: aix_osp
   srcname: aria2
   visiblename: aria2
@@ -2026,23 +1990,28 @@
   licenses:
     - GPL-2.0-or-later
   vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.14"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: aria2
+  binnames:
+    - aria2
+    - libaria2-0
+    - libaria2-0-dev
+  visiblename: aria2
+  version: 1.35.0
+  origversion: 1.35.0-3
+  status: outdated
+  maintainers:
+    - patrick@ch.tario.org
+    - kartik@debian.org
   categories:
-    - Communications
+    - net
   vulnerable: true
 - repo: npackd_stable
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: "1.12"
+  version: 1.10.9
   origversion: null
   status: legacy
   licenses:
@@ -2101,23 +2070,6 @@
   categories:
     - net
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: aria2
-  binnames:
-    - aria2
-    - libaria2-0
-    - libaria2-0-dev
-  visiblename: aria2
-  version: 1.35.0
-  origversion: 1.35.0-3
-  status: outdated
-  maintainers:
-    - patrick@ch.tario.org
-    - kartik@debian.org
-  categories:
-    - net
-  vulnerable: true
 - repo: epel_7
   srcname: aria2
   visiblename: aria2
@@ -2157,18 +2109,6 @@
     - GPLv2+ with exceptions
   categories:
     - Unspecified
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: 1.14.2
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
   vulnerable: true
 - repo: gobolinux
   srcname: Aria2
@@ -2273,6 +2213,30 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
+  version: 1.9.5
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.10"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
   version: 1.10.6
   origversion: null
   status: legacy
@@ -2309,18 +2273,6 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
-  version: 1.10.9
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
   version: 1.11.1
   origversion: null
   status: legacy
@@ -2345,6 +2297,30 @@
   srcname: net.sourceforge.aria2.Aria2
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
+  version: "1.19"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.12"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
   version: 1.12.1
   origversion: null
   status: legacy
@@ -2358,6 +2334,42 @@
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
   version: "1.13"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.14"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: 1.14.2
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Communications
+  vulnerable: true
+- repo: npackd_stable
+  srcname: net.sourceforge.aria2.Aria2
+  binname: net.sourceforge.aria2.Aria2
+  visiblename: Aria2
+  version: "1.15"
   origversion: null
   status: legacy
   licenses:
@@ -2490,18 +2502,6 @@
   binname: net.sourceforge.aria2.Aria2
   visiblename: Aria2
   version: 1.18.10
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Communications
-  vulnerable: true
-- repo: npackd_stable
-  srcname: net.sourceforge.aria2.Aria2
-  binname: net.sourceforge.aria2.Aria2
-  visiblename: Aria2
-  version: "1.19"
   origversion: null
   status: legacy
   licenses:
