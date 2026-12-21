@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,853 · **Forks**: 3,968 · **Open issues**: 1,953 · **Contributors**: 64
+- **Stars**: 43,861 · **Forks**: 3,967 · **Open issues**: 1,953 · **Contributors**: 64
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 5 | 0 | 2 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 7 | 1 | 5 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 9 | 1 | 8 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 18 | 1 | 33 | 0 |
-| 360d | 2025-12-25 | 0 | 4 | 25 | 1 | 44 | 4 |
-| last720d | 2024-12-30 | 0 | 6 | 28 | 6 | 86 | 12 |
+| 30d | 2026-11-21 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 7 | 1 | 5 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 9 | 1 | 8 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 18 | 1 | 33 | 0 |
+| 360d | 2025-12-26 | 0 | 4 | 25 | 1 | 44 | 4 |
+| last720d | 2024-12-31 | 0 | 6 | 28 | 6 | 86 | 12 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for aria2 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:47:03Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:38Z._
