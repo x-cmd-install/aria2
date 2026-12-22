@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 43,861 · **Forks**: 3,967 · **Open issues**: 1,953 · **Contributors**: 64
+- **Stars**: 43,875 · **Forks**: 3,968 · **Open issues**: 1,953 · **Contributors**: 64
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 5 | 0 | 2 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 7 | 1 | 5 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 9 | 1 | 8 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 18 | 1 | 33 | 0 |
-| 360d | 2025-12-26 | 0 | 4 | 25 | 1 | 44 | 4 |
-| last720d | 2024-12-31 | 0 | 6 | 28 | 6 | 86 | 12 |
+| 30d | 2026-11-22 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 7 | 1 | 5 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 9 | 1 | 8 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 18 | 1 | 33 | 0 |
+| 360d | 2025-12-27 | 0 | 4 | 25 | 1 | 44 | 4 |
+| last720d | 2025-01-01 | 0 | 6 | 28 | 6 | 86 | 12 |
 
 ## Release assets
 
@@ -76,25 +76,6 @@ Lowest-scoring checks:
 | [aria2-1.37.0.tar.gz](https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0.tar.gz) | 3.7 MiB | `native/unknown` |
 | [aria2-1.37.0.tar.xz](https://github.com/aria2/aria2/releases/download/release-1.37.0/aria2-1.37.0.tar.xz) | 1.6 MiB | `other` |
 
-## Distribution status
-
-Reported by **230** distros on [repology.org](https://repology.org/project/aria2). **146** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.37.0` | ✅ latest |
-| Debian 14 | `1.37.0` | ✅ latest |
-| Debian 13 | `1.37.0` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.37.0` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.37.0` | ✅ latest |
-| Arch | `1.37.0` | ✅ latest |
-| Homebrew | `1.37.0` | ✅ latest |
-| Fedora rawhide | `1.37.0` | ✅ latest |
-| Nix unstable | `1.37.0` | ✅ latest |
-| Void | `1.37.0` | ✅ latest |
-| Alpine edge | `1.37.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.37.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for aria2 lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aria2` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +85,4 @@ Install metadata for aria2 lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:18:38Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:34:06Z._
